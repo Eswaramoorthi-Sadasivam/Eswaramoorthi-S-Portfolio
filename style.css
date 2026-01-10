@@ -152,3 +152,86 @@ a:hover { color:var(--secondary); }
   .hero-image { margin-top:2rem; }
   .skills-grid { flex-direction:column; align-items:center; }
 }
+
+/* Projects Section Background */
+.projects-section {
+  background: linear-gradient(135deg, #f5f7fa 0%, #e0eafc 100%);
+  padding: 5rem 0;
+}
+
+/* Section title centered and highlighted */
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2.5rem;
+  justify-items: center; /* center cards horizontally */
+}
+
+/* Project Card */
+.project-card {
+  background: #fff; /* cards stay white to contrast gradient */
+  border-left: 6px solid #4a90e2; /* accent border */
+  border-radius: 14px;
+  padding: 2rem;
+  max-width: 520px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  border-color: #f39c12; /* hover accent color */
+}
+
+/* Project title */
+.project-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+/* Client info */
+.project-client {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+  color: #555;
+}
+
+/* Muted text */
+.muted {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Nested lists */
+.project-body ul ul {
+  list-style-type: circle;
+  margin-left: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .project-card {
+    padding: 1.5rem;
+  }
+  .projects-grid {
+    gap: 2rem;
+  }
+}
+
